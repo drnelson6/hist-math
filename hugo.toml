@@ -1,4 +1,4 @@
-baseURL = 'https://americanphilosophicalsociety.github.io/hist-math/'
+baseURL = 'http://histmath.amphilsoc.org'
 languageCode = 'en-us'
 title = 'Contours of American Mathematics'
 theme = ['rittenhouse', 'hugo-bibliography']
