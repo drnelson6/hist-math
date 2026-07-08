@@ -18,4 +18,4 @@ After the war, as America’s mathematicians reestablished their academic and re
   {{<bibliography style="chicago-note-bibliography" keyword="3XN22DLX">}}
 {{< /render_json >}}
 
-{{< render_breadcrumbs previous="/hist-math/early-twentieth-century">}}
+{{< render_breadcrumbs previous="/early-twentieth-century">}}

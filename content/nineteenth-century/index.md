@@ -18,4 +18,4 @@ By the century’s closing quarter, the Land Grant Act of 1862 had resulted in t
   {{<bibliography style="chicago-note-bibliography" keyword="I5V35NSN">}}
 {{< /render_json >}}
 
-{{< render_breadcrumbs previous="/hist-math/early-america" next="/hist-math/early-twentieth-century" >}}
+{{< render_breadcrumbs previous="/early-america" next="/early-twentieth-century" >}}

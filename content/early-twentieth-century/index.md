@@ -16,4 +16,4 @@ With this infrastructure supporting research-oriented programs from coast to coa
   {{<bibliography style="chicago-note-bibliography" keyword="EBZDLQ9F">}}
 {{< /render_json >}}
 
-{{< render_breadcrumbs previous="/hist-math/nineteenth-century" next="/hist-math/postwar" >}}
+{{< render_breadcrumbs previous="/nineteenth-century" next="/postwar" >}}
